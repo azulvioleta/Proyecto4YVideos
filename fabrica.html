@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercado Circular — Panel de Fábrica</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-pagina="fabrica">
+    <header class="encabezado-principal">
+        <div class="encabezado-contenido">
+            <div class="marca">
+                <span class="icono-marca" aria-hidden="true">♻️</span>
+                <div>
+                    <h1>Mercado Circular</h1>
+                    <p>Portal de Intercambio para Fábricas Miembro</p>
+                </div>
+            </div>
+            <div class="acciones-header">
+                <span id="bienvenida" class="usuario-pill"></span>
+                <button type="button" class="boton-secundario" onclick="cerrarSesion()">Cerrar sesión</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="contenedor-principal layout-fabrica">
+        <aside class="columna-formulario">
+            <section class="tarjeta">
+                <h2>Publicar material</h2>
+                <p class="subtitulo">Registra un excedente disponible o solicita materia prima.</p>
+
+                <form id="formAnuncio">
+                    <div class="campo-grupo">
+                        <label for="tipo">Tipo de publicación</label>
+                        <select id="tipo" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="Oferta">Oferta (Excedente disponible)</option>
+                            <option value="Solicitud">Solicitud (Material requerido)</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="material">Material</label>
+                        <input type="text" id="material" placeholder="Ej. Algodón reciclado, PET, Acero" required>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="cantidad">Cantidad</label>
+                        <input type="text" id="cantidad" placeholder="Ej. 50 kg, 120 unidades" required>
+                    </div>
+
+                    <div class="campo-grupo">
+                        <label for="descripcion">Descripción (opcional)</label>
+                        <textarea id="descripcion" rows="3" placeholder="Detalles técnicos, pureza o ubicación de entrega"></textarea>
+                    </div>
+
+                    <button type="submit" class="boton-primario boton-ancho">Publicar anuncio</button>
+                </form>
+
+                <div id="mensajeFabrica" class="alerta alerta-exito d-none" role="status"></div>
+            </section>
+        </aside>
+
+        <section class="columna-listados">
+            <div class="bloque-listado">
+                <div class="cabecera-seccion">
+                    <div>
+                        <h2>Mercado disponible (Otras fábricas)</h2>
+                        <p class="subtitulo">Publicaciones aprobadas por el administrador listas para intercambio.</p>
+                    </div>
+                </div>
+                <div id="listaAnuncios" class="grid-anuncios"></div>
+            </div>
+
+            <div class="bloque-listado">
+                <div class="cabecera-seccion">
+                    <div>
+                        <h2>Mis publicaciones</h2>
+                        <p class="subtitulo">Consulta el estado de revisión de tus propios anuncios.</p>
+                    </div>
+                </div>
+                <div id="misAnuncios" class="grid-anuncios"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+
+
+<footer>
+    <p>© 2026 Mercado Circular. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>

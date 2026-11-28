@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercado Circular — Iniciar sesión</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-pagina="login">
+    <header class="encabezado-principal">
+        <div class="encabezado-contenido">
+            <div class="marca">
+                <span class="icono-marca" aria-hidden="true"></span>
+                <div>
+                    <h1>Mercado Circular</h1>
+                    <p>Red de economía circular e intercambio de materiales industriales</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="contenedor-login">
+        <section class="tarjeta formulario-login">git reflog
+            <div class="tarjeta-cabecera">
+                <h2 >Iniciar sesión</h2>
+                <p class="subtitulo">Ingresa tus contraseñas para acceder a tu cuenta .</p><br>
+            </div>
+
+            <form id="formLogin" novalidate>
+                <div class="campo-grupo">
+                    <label for="inputUser">Usuario</label>
+                    <input type="text" id="inputUser" placeholder="Ej. admin o Textiles del Bajío" autocomplete="username" required>
+                </div>
+               
+                <div class="campo-grupo">
+    <label for="inputPass">Contraseña</label>
+    <div class="campo-password">
+        <input type="text" id="inputPass"
+        autocomplete="current-password" required>
+    </div>
+</div>  
+
+
+                <div id="errorMsg" class="alerta alerta-error d-none" role="alert">
+                    Usuario o contraseña incorrectos. Verifica tus datos.
+                </div>
+
+                <button type="submit" class="boton-primario boton-ancho">Entrar al sistema</button>
+            </form>
+        </section>
+
+       <section class="tarjeta tarjeta-ayuda">
+    <h3>Cuentas de demostración</h3>
+
+    <p> admin / 123 </p>
+    <p> Textiles del Bajío / 123</p>
+    <p> Hilados Mexicanos / 123</p>
+
+</section>
+    </main>
+
+    <script src="js/script.js"></script>
+
+
+<footer>
+    <p>© 2026 Mercado Circular. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>

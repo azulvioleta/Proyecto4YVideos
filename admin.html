@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercado Circular — Panel de Administrador</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body data-pagina="admin">
+    <header class="encabezado-principal">
+        <div class="encabezado-contenido">
+            <div class="marca">
+                <span class="icono-marca" aria-hidden="true"></span>
+                <div>
+                    <h1>Mercado Circular</h1>
+                    <p>Panel de Administración y Moderación de Red</p>
+                </div>
+            </div>
+            <div class="acciones-header">
+                <span id="bienvenida" class="usuario-pill"></span>
+                <button type="button" class="boton-secundario" onclick="cerrarSesion()">Cerrar sesión</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="contenedor-principal">
+        <section class="resumen-metricas" aria-label="Resumen de publicaciones">
+            <div class="metrica-card">
+                <span class="metrica-titulo">Total de anuncios</span>
+                <strong id="statTotal" class="metrica-valor">0</strong>
+            </div>
+            <div class="metrica-card pendiente-border">
+                <span class="metrica-titulo">Pendientes</span>
+                <strong id="statPendientes" class="metrica-valor text-pendiente">0</strong>
+            </div>
+            <div class="metrica-card aprobado-border">
+                <span class="metrica-titulo">Aprobados</span>
+                <strong id="statAprobados" class="metrica-valor text-aprobado">0</strong>
+            </div>
+            <div class="metrica-card rechazado-border">
+                <span class="metrica-titulo">Rechazados</span>
+                <strong id="statRechazados" class="metrica-valor text-rechazado">0</strong>
+            </div>
+        </section>
+
+        <section class="seccion-contenido">
+            <div class="cabecera-seccion">
+                <div>
+                    <h2>Gestión de anuncios</h2>
+                    <p class="subtitulo">Aprueba o rechaza las ofertas y solicitudes publicadas por las fábricas.</p>
+                </div>
+                <div class="filtros-grupo" role="group" aria-label="Filtrar anuncios por estado">
+                    <button type="button" class="filtro-btn activo" data-filtro="todos" onclick="filtrarAdmin('todos', this)">Todos</button>
+                    <button type="button" class="filtro-btn" data-filtro="pendiente" onclick="filtrarAdmin('pendiente', this)">Pendientes</button>
+                    <button type="button" class="filtro-btn" data-filtro="aprobado" onclick="filtrarAdmin('aprobado', this)">Aprobados</button>
+                    <button type="button" class="filtro-btn" data-filtro="rechazado" onclick="filtrarAdmin('rechazado', this)">Rechazados</button>
+                </div>
+            </div>
+
+            <div id="listaAnuncios" class="grid-anuncios"></div>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+
+
+<footer>
+    <p>© 2026 Mercado Circular. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
